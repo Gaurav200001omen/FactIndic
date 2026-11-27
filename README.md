@@ -1,4 +1,4 @@
-# FactIndic v2: Self-Correcting Factuality-Aware Summarization for Indic & Code-Mixed Languages
+# FactIndic: Self-Correcting Factuality-Aware Summarization for Indic & Code-Mixed Languages
 **Course:** CSET 346 – Natural Language Processing  
 **Instructor:** Dr. Geetanjali Singh  
 
