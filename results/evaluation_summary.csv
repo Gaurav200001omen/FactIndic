@@ -1,0 +1,7 @@
+text_type,strategy,rouge1_p,rouge1_r,rouge1_f1,rougeL_f1,num_precision,num_recall,num_f1,hfs_indic_score,summary_len,compression_ratio,inference_time_sec,refine_triggered
+Code-Mixed,factindic_refine,0.3388,0.521,0.4092,0.3283,0.8767,0.83,0.8484,0.729,35.3,0.9457,28.485,0.7
+Code-Mixed,factuality,0.3229,0.4968,0.3902,0.3032,0.8433,0.7967,0.8151,0.7036,35.4,0.9465,16.8509,0.0
+Code-Mixed,standard,0.3154,0.4087,0.3522,0.2633,0.725,0.605,0.6548,0.6424,29.1,0.7743,13.5298,0.0
+Monolingual,factindic_refine,0.0629,0.475,0.1112,0.0965,0.885,0.875,0.8774,0.4851,33.6,0.9523,34.9163,1.0
+Monolingual,factuality,0.0559,0.425,0.0988,0.0789,0.8183,0.8167,0.8131,0.4487,35.5,1.0096,18.4721,0.0
+Monolingual,standard,0.0472,0.32,0.0821,0.0678,0.6667,0.5767,0.6145,0.4292,31.2,0.8752,15.3651,0.0
